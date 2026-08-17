@@ -1,0 +1,7 @@
+{
+  "name": "YS GoRides | Automotive Lubricants",
+  "description": "Official e-commerce store for YS GoRides motorcycle engine oils, 4T 20W40 fully synthetic lubricants, order tracking, and dealer network in Kamtaul, Darbhanga, Bihar, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-accent: 'Space Grotesk', sans-serif;
+    --bg-dark: #050B18;
+    --card-dark: #0B132B;
+    --card-dark-secondary: #111C38;
+    --border-dark: #1E293B;
+    --accent-red: #E61E2A;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #050B18;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050B18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E61E2A;
+}
+
+/* Sophisticated Dark Carbon & Ambient patterns */
+.bg-carbon-pattern {
+  background-color: #050B18;
+  background-image: radial-gradient(rgba(230, 30, 42, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.bg-metallic-gradient {
+  background: linear-gradient(135deg, rgba(17, 28, 56, 0.8) 0%, rgba(11, 19, 43, 0.95) 100%);
+}
+
+.border-metallic {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.text-glow-red {
+  text-shadow: 0 0 20px rgba(230, 30, 42, 0.45);
+}
+
+/* Print Styles for Official Tax Invoice */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .invoice-printable {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 20px !important;
+  }
+}
+
