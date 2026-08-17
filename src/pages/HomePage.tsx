@@ -18,6 +18,7 @@ import {
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/product/ProductCard';
 import { RatingStars } from '../components/common/RatingStars';
+import { ASSET_IMAGES } from '../assets/images';
 
 interface HomePageProps {
   setActivePage: (page: string, meta?: any) => void;
@@ -179,7 +180,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 {/* Main Product Render */}
                 <div className="relative w-4/5 h-4/5 flex items-center justify-center">
                   <img
-                    src="/src/assets/images/gorides_product_bottle_1786963319643.jpg"
+                    src={ASSET_IMAGES.productBottle}
                     alt="YS GoRides Super 4T 20W40 Motorcycle Engine Oil"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-contain filter drop-shadow-[0_20px_30px_rgba(0,0,0,0.9)] group-hover:scale-105 transition-transform duration-500"
@@ -350,7 +351,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           <div className="lg:col-span-5 relative">
             <div className="rounded-3xl overflow-hidden border border-slate-800 shadow-2xl relative">
               <img
-                src="/src/assets/images/gorides_engine_detail_1786963346090.jpg"
+                src={ASSET_IMAGES.engineDetail}
                 alt="Motorcycle Engine Gear & Lubrication Film"
                 referrerPolicy="no-referrer"
                 className="w-full h-auto object-cover"

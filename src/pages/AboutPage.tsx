@@ -11,6 +11,7 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { BrandLogo } from '../components/common/BrandLogo';
+import { ASSET_IMAGES } from '../assets/images';
 
 interface AboutPageProps {
   setActivePage: (page: string, meta?: any) => void;
@@ -78,7 +79,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ setActivePage }) => {
         <div className="lg:col-span-6 relative">
           <div className="rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-950 p-4">
             <img
-              src="/src/assets/images/gorides_engine_detail_1786963346090.jpg"
+              src={ASSET_IMAGES.engineDetail}
               alt="YS GoRides Engine Lubrication Film Testing"
               referrerPolicy="no-referrer"
               className="w-full h-auto rounded-xl object-cover"
